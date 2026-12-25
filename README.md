@@ -1,26 +1,26 @@
-# Ozetlee — Yapay Zekâ Destekli YouTube Görselli Konu Anlatımı
+# Summary — AI-Powered YouTube Visual Topic Explainer
 
-**Ozetlee**, herhangi bir YouTube videosunun transkriptini alıp **kendi bilgisayarınızda çalışan yerel yapay zekâları (Ollama, LM Studio)** veya **bulut API'lerini (Google Gemini, OpenAI, Anthropic Claude)** kullanarak görsellerle desteklenmiş kapsamlı bir **konu anlatımı ve özet** oluşturan ücretsiz Windows masaüstü uygulamasıdır.
+**Summary** is a free Windows desktop application that extracts the transcript of any YouTube video and generates a structured **topic explanation and summary with visual diagrams**, using either **local AI models on your computer (Ollama, LM Studio)** or **cloud AI APIs (Google Gemini, OpenAI, Anthropic Claude)**.
 
-## Özellikler
-- **Yerel Yapay Zekâ Desteği (Ücretsiz & Gizli):** Bilgisayarınızdaki **Ollama** veya **LM Studio** modellerini tek tıkla otomatik tarar ve kullanır.
-- **Bulut Yapay Zekâ Desteği:** Google Gemini, OpenAI (ChatGPT), Anthropic Claude veya OpenAI uyumlu herhangi bir API ile çalışır.
-- **Otomatik Görsel Üretimi:** Her video için otomatik olarak **Konu Akış Şeması (`akis_semasi.png`)** ve **Bölüm Özet Kartı (`ozet_karti.png`)** üretir.
-- **HTML & Markdown Çıktısı:** Görsellerle zenginleştirilmiş, tarayıcıda açılabilen modern bir HTML raporu ve Markdown dosyası oluşturur.
+## Features
+- **Local AI Support (Free & Private):** Automatically scans and uses **Ollama** or **LM Studio** models running on your own computer.
+- **Cloud AI Support:** Works with Google Gemini, OpenAI (ChatGPT), Anthropic Claude, or any OpenAI-compatible endpoint (vLLM, Groq, OpenRouter, etc.).
+- **Automatic Visual Infographics:** Generates a **Topic Flow Diagram (`akis_semasi.png`)** and **Section Summary Card (`ozet_karti.png`)** for every video.
+- **HTML & Markdown Export:** Produces a clean, browser-ready HTML report and a Markdown document with embedded visuals.
 
-## Kullanım (`.exe` ile)
-1. [Releases](../../releases) sayfasından `Ozetlee.exe` dosyasını indirin ve çalıştırın (kurulum gerektirmez).
-2. YouTube video linkini yapıştırın.
-3. Bilgisayarınızdaki yapay zekâ sağlayıcısını seçin (ör. `Ollama` seçip **Modelleri Tara** butonuna basın) veya API anahtarınızı girin.
-4. **Konu Anlatımı ve Görselleri Oluştur** butonuna tıklayın.
+## Usage (`.exe`)
+1. Download `Ozetlee.exe` from the [Releases](../../releases) page and run it (no installation required).
+2. Paste a YouTube video link.
+3. Choose your AI provider (e.g., select `Ollama` and click **Scan Models / Modelleri Tara**) or enter your API key.
+4. Click **Konu Anlatımı ve Görselleri Oluştur** to generate the visual report.
 
-## Kaynak Koddan Çalıştırma ve Derleme
+## Run from Source & Build `.exe`
 ```powershell
 pip install -r requirements.txt
 python src/app.py
 ```
 
-`.exe` dosyası oluşturmak için:
+To package as a single Windows `.exe`:
 ```powershell
 pyinstaller --noconfirm --onefile --windowed --name Ozetlee --paths src src/app.py
 ```
