@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube Summary (Ozetlee) — Visual AI Topic Explainer</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, sans-serif; margin: 0; background: #f1f5f9; color: #0f172a; }
+    .hero { background: linear-gradient(135deg, #1e3a8a, #0f766e); color: #fff; padding: 56px 24px; text-align: center; }
+    .hero h1 { margin: 0 0 12px; font-size: 36px; }
+    .hero p { max-width: 720px; margin: 0 auto 28px; font-size: 17px; color: #dbeafe; line-height: 1.6; }
+    .btn-row { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 14px 26px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 15px; transition: transform 0.15s; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: #ffffff; color: #1e3a8a; }
+    .btn-secondary { background: rgba(255,255,255,0.15); color: #ffffff; border: 1px solid rgba(255,255,255,0.4); }
+    .container { max-width: 960px; margin: -24px auto 48px; padding: 0 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .card { background: #fff; border-radius: 14px; padding: 24px; box-shadow: 0 8px 24px rgba(15,23,42,0.06); border: 1px solid #e2e8f0; }
+    .card h3 { margin-top: 0; color: #1e3a8a; }
+    .card p { color: #475569; line-height: 1.6; margin-bottom: 0; }
+    .steps { background: #fff; border-radius: 14px; padding: 28px; margin-top: 22px; border: 1px solid #e2e8f0; }
+    .steps h2 { margin-top: 0; }
+    .steps ol { line-height: 1.9; color: #334155; }
+    footer { text-align: center; padding: 24px; color: #64748b; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <h1>YouTube Summary (Ozetlee)</h1>
+    <p>Turn any YouTube video into a structured visual topic explanation with flowcharts and summary cards — powered by your choice of local AI (Ollama, LM Studio) or cloud AI (Gemini, OpenAI, Claude).</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="https://github.com/Beyzacar/youtube-summary/releases/latest/download/Ozetlee.exe">⬇ Download Ozetlee.exe (Windows)</a>
+      <a class="btn btn-secondary" href="https://github.com/Beyzacar/youtube-summary">View Source on GitHub</a>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="grid">
+      <div class="card">
+        <h3>Local AI (Free & Private)</h3>
+        <p>Automatically detects Ollama and LM Studio models installed on your own computer so your data never leaves your PC.</p>
+      </div>
+      <div class="card">
+        <h3>Cloud AI Support</h3>
+        <p>Prefer cloud models? Enter your Google Gemini, OpenAI (ChatGPT), Anthropic Claude, or custom OpenAI-compatible API key.</p>
+      </div>
+      <div class="card">
+        <h3>Visual Infographics</h3>
+        <p>Automatically generates PNG flowcharts, section summary cards, and a clean HTML + Markdown study guide for every video.</p>
+      </div>
+    </div>
+
+    <div class="steps">
+      <h2>How to Use</h2>
+      <ol>
+        <li>Click <strong>Download Ozetlee.exe</strong> above (single portable file, ~35 MB, no installation needed).</li>
+        <li>Paste any YouTube video link.</li>
+        <li>Select your AI provider (e.g., <strong>Ollama</strong> → click <em>Modelleri Tara / Scan Models</em>) or paste an API key.</li>
+        <li>Click generate to get your PNG diagrams and HTML topic explanation.</li>
+      </ol>
+    </div>
+  </main>
+
+  <footer>
+    Open Source on <a href="https://github.com/Beyzacar/youtube-summary">GitHub (Beyzacar/youtube-summary)</a>
+  </footer>
+</body>
+</html>
