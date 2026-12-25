@@ -1,9 +1,9 @@
 # YouTube Summary — AI-Powered Visual Topic Explainer
 
-[![Download Ozetlee.exe](https://img.shields.io/badge/Download-Ozetlee.exe%20(Windows)-2563EB?style=for-the-badge&logo=windows)](https://github.com/Beyzacar/youtube-summary/releases/latest/download/Ozetlee.exe)
+[![Download YouTubeSummary.exe](https://img.shields.io/badge/Download-YouTubeSummary.exe%20(Windows)-2563EB?style=for-the-badge&logo=windows)](https://github.com/Beyzacar/youtube-summary/releases/latest/download/YouTubeSummary.exe)
 [![GitHub Pages](https://img.shields.io/badge/Web%20Page-Open%20on%20GitHub%20Pages-0F766E?style=for-the-badge)](https://beyzacar.github.io/youtube-summary/)
 
-**Direct Download:** Click [**Ozetlee.exe**](https://github.com/Beyzacar/youtube-summary/releases/latest/download/Ozetlee.exe) (or open [`dist/Ozetlee.exe`](dist/Ozetlee.exe) in this repository) to run immediately on Windows — no Python or installation required.
+**Direct Download:** Click [**YouTubeSummary.exe**](https://github.com/Beyzacar/youtube-summary/releases/latest/download/YouTubeSummary.exe) (or open [`dist/YouTubeSummary.exe`](dist/YouTubeSummary.exe) in this repository) to run immediately on Windows — no Python or installation required.
 
 ---
 
@@ -16,7 +16,7 @@
 - **HTML & Markdown Export:** Produces a clean, browser-ready HTML report and a Markdown document with embedded visuals.
 
 ## Quick Start
-1. Download [**Ozetlee.exe**](https://github.com/Beyzacar/youtube-summary/releases/latest/download/Ozetlee.exe).
+1. Download [**YouTubeSummary.exe**](https://github.com/Beyzacar/youtube-summary/releases/latest/download/YouTubeSummary.exe).
 2. Paste a YouTube video link.
 3. Choose your AI provider (e.g., select `Ollama` and click **Modelleri Tara / Scan Models**) or enter your API key.
 4. Click **Konu Anlatımı ve Görselleri Oluştur** to generate the visual report.
@@ -29,5 +29,5 @@ python src/app.py
 
 To package as a single Windows `.exe`:
 ```powershell
-pyinstaller --noconfirm --onefile --windowed --name Ozetlee --paths src src/app.py
+pyinstaller --noconfirm --onefile --windowed --name YouTubeSummary --paths src src/app.py
 ```
